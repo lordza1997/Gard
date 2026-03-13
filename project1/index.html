@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Anniversary & Recap — หน้าแรก</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="page page-index">
+        <header class="hero">
+            <h1 class="logo">Anniversary & Recap</h1>
+            <p class="subtitle">กรอกข้อมูลวันครบรอบ อัปโหลดรูป และไปต่อเพื่อเพิ่มคำอวยพร</p>
+        </header>
+
+        <section class="card">
+            <h2>1. ข้อมูลวันครบรอบ</h2>
+            <label class="field">วันที่ของวันครบรอบ
+                <input id="annivDate" type="date">
+            </label>
+            <label class="field">ชื่อเหตุการณ์ / บุคคล
+                <input id="annivName" type="text" placeholder="เช่น ครบรอบวันแต่งงานของพ่อแม่">
+            </label>
+
+            <div class="field">
+                <label>รูปภาพประกอบ (เลือกหลายรูปได้)</label>
+                <div class="upload-area" id="uploadArea">
+                    <div class="hint">ลากรูปมาวางหรือคลิกเพื่อเลือกไฟล์</div>
+                    <input id="imageInput" type="file" accept="image/*" multiple>
+                    <div id="preview" class="preview-grid"></div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="nextToWish" class="btn btn-primary">ถัดไป →</button>
+            </div>
+        </section>
+
+        <footer class="footnote">ไม่ต้องใช้ backend — ข้อมูลจะถูกเก็บไว้ที่เครื่อง (localStorage)</footer>
+    </main>
+
+    <script src="script.js" type="module"></script>
+</body>
+
+</html>

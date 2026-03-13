@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Anniversary & Recap — คำอวยพร</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page page-wish">
+    <header class="hero">
+      <h1 class="logo">เขียนคำอวยพร</h1>
+      <p class="subtitle">พิมพ์คำอวยพรหรือข้อความพิเศษสำหรับวันครบรอบ</p>
+    </header>
+
+    <section class="card">
+      <h2>2. คำอวยพร</h2>
+      <label class="field">ชื่อผู้ส่ง (ใส่ชื่อหรือแสดงตน)
+        <input id="wishSender" type="text" placeholder="เช่น สมชาย">
+      </label>
+      <label class="field">ข้อความอวยพร
+        <textarea id="wishText" rows="6" placeholder="พิมพ์คำอวยพรที่นี่..."></textarea>
+      </label>
+
+      <div class="actions">
+        <button id="backToIndex" class="btn">← ย้อนกลับ</button>
+        <button id="nextToSummary" class="btn btn-primary">ถัดไป →</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>

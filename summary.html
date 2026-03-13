@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Anniversary & Recap — สรุปข้อมูล</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page page-summary">
+    <header class="hero">
+      <h1 class="logo">ตรวจสอบข้อมูล</h1>
+      <p class="subtitle">ตรวจสอบรายละเอียดก่อนยืนยัน</p>
+    </header>
+
+    <section class="card">
+      <h2>3. สรุปข้อมูล</h2>
+      <div class="summary-block">
+        <strong>วันครบรอบ:</strong> <span id="sumDate"></span>
+      </div>
+      <div class="summary-block">
+        <strong>ชื่อเหตุการณ์:</strong> <span id="sumName"></span>
+      </div>
+      <div class="summary-block">
+        <strong>รูปภาพ:</strong>
+        <div id="sumImages" class="preview-grid"></div>
+      </div>
+      <div class="summary-block">
+        <strong>คำอวยพร:</strong>
+        <div id="sumWish"></div>
+      </div>
+
+      <div class="actions">
+        <button id="backToWish" class="btn">← ย้อนกลับ</button>
+        <button id="confirmBtn" class="btn btn-primary">ยืนยันและไปยัง Recap →</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Anniversary & Recap — สรุปสุดท้าย</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page page-recap">
+    <header class="hero">
+      <h1 class="logo">Recap</h1>
+      <p class="subtitle">สรุปข้อมูลทั้งหมดอย่างสวยงาม</p>
+    </header>
+
+    <section class="card recap-card story">
+      <div class="progress">ขั้นตอน <span id="stepIndex">1</span>/4</div>
+
+      <!-- global nav arrows for story feel -->
+      <button class="slide-nav prev" id="globalPrev" aria-label="ก่อนหน้า">‹</button>
+      <button class="slide-nav next" id="globalNext" aria-label="ถัดไป">›</button>
+
+      <div id="stepDate" class="recap-step slide active">
+        <h3>1 — วันครบรอบ</h3>
+        <div id="finalDate" class="recap-line large"></div>
+        <div id="finalName" class="recap-line large"></div>
+        <div class="actions">
+          <button id="toWishFromDate" class="btn btn-primary">ถัดไป</button>
+        </div>
+      </div>
+
+      <div id="stepWish" class="recap-step slide">
+        <h3>2 — คำอวยพร</h3>
+        <div id="finalWish" class="recap-wish large"></div>
+        <div class="actions">
+          <button id="backFromWish" class="btn">← ย้อนกลับ</button>
+          <button id="toSender" class="btn btn-primary">ถัดไป</button>
+        </div>
+      </div>
+
+      <div id="stepSender" class="recap-step slide">
+        <h3>3 — ข้อมูลคนส่ง</h3>
+        <div id="finalSender" class="recap-line large"></div>
+        <div class="actions">
+          <button id="backFromSender" class="btn">← ย้อนกลับ</button>
+          <button id="toFinal" class="btn btn-primary">ถัดไป</button>
+        </div>
+      </div>
+
+      <div id="stepFinal" class="recap-step slide">
+        <h3>4 — สรุปทั้งหมด</h3>
+        <div class="summary-block"><strong>วันครบรอบ:</strong> <span id="sumFinalDate"></span></div>
+        <div class="summary-block"><strong>ชื่อเหตุการณ์:</strong> <span id="sumFinalName"></span></div>
+        <div class="summary-block"><strong>คำอวยพร:</strong> <div id="sumFinalWish"></div></div>
+
+        <div class="story-images">
+          <button id="storyPrevImg" class="img-nav" aria-label="รูปก่อนหน้า">‹</button>
+          <img id="storyImage" alt="รูปสรุป" src="" />
+          <button id="storyNextImg" class="img-nav" aria-label="รูปถัดไป">›</button>
+        </div>
+
+        <div id="finalImages" class="preview-grid thumbs"></div>
+
+        <div class="actions">
+          <button id="backFromFinal" class="btn">← ย้อนกลับ</button>
+          <button id="exportRecap" class="btn btn-primary">ดาวน์โหลด JSON</button>
+          <button id="startOver" class="btn">เริ่มใหม่</button>
+        </div>
+      </div>
+
+      <div class="dots" id="imageDots"></div>
+    </section>
+  </main>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>
